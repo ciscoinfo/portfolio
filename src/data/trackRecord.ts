@@ -17,7 +17,7 @@ export const stats: Stat[] = [
     color: "#FF7A1F",
   },
   {
-    value: "40,000+",
+    value: "20,000+",
     label: "users across the developer platforms I help secure (GitLab, Artifactory, RBAC)",
     color: "#31A7BB",
   },
